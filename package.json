@@ -1,0 +1,22 @@
+{
+  "name": "devlog",
+  "version": "1.0.0",
+  "description": "A terminal journal for developers",
+  "main": "src/index.js",
+  "type": "module",
+  "bin": {
+    "devlog": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": ["cli", "journal", "developer", "log"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "commander": "^15.0.0",
+    "dayjs": "^1.11.21",
+    "inquirer": "^14.0.2"
+  }
+}
